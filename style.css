@@ -57,3 +57,19 @@ footer{padding:25px 4%;background:#051226;display:flex;justify-content:space-bet
 .archive-reel{max-width:420px;margin:0 auto;text-align:center}.archive-reel video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border-radius:14px;object-fit:contain;background:#090914}
 @media(max-width:1200px){.release-summary{margin:0 28px 40px}}
 @media(max-width:550px){.evergreen-hero{min-height:210px}.evergreen-home{min-height:330px}.evergreen-inner{padding:30px 18px}.evergreen-inner h1{max-width:100%}.evergreen-inner p{max-width:90%;margin-bottom:20px}.sound-bars{right:0;bottom:0;width:55%;height:85%;opacity:.17}.evergreen-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.evergreen-tiles .tile{padding:15px;min-height:128px}.evergreen-tiles .tile h2{font-size:1.05rem}.evergreen-tiles .tile p{font-size:.78rem}.release-summary{margin:0 18px 30px;padding:20px}.evergreen-actions .button{padding:11px 16px}.home-explore{padding-bottom:24px}}
+
+/* Bart's year-round publicity artwork */
+.bart-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch;min-height:0;background:linear-gradient(125deg,#061629,#102544 55%,#10142b)}
+.bart-hero .evergreen-inner{width:100%;max-width:610px;padding:36px clamp(24px,4.5vw,76px);margin:auto 0 auto auto;z-index:1}
+.bart-hero .evergreen-inner h1{font-size:clamp(2.4rem,4.7vw,5.25rem);max-width:100%;line-height:1.06}
+.bart-hero.evergreen-home .evergreen-inner h1{font-size:clamp(3rem,6.3vw,6.8rem)}
+.bart-hero .evergreen-inner p{max-width:100%}
+.bart-art{position:relative;aspect-ratio:3/2;min-width:0;overflow:hidden;align-self:stretch}
+.bart-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+.bart-art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#10254499,transparent 16%)}
+.bart-gallery-section{padding-bottom:10px}
+.bart-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bart-gallery figure{margin:0;background:#0b1b32;border:1px solid #c4a87788;border-radius:12px;overflow:hidden}
+.bart-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.bart-gallery figcaption{font-weight:bold;color:var(--gold);padding:12px 16px}
+@media(max-width:700px){.bart-hero{grid-template-columns:1fr}.bart-hero .evergreen-inner{max-width:none;margin:0;padding:26px 18px 30px}.bart-hero .evergreen-inner h1{font-size:clamp(2.2rem,9vw,4.3rem)}.bart-hero.evergreen-home .evergreen-inner h1{font-size:clamp(2.8rem,10vw,4.8rem)}.bart-art{grid-row:1;aspect-ratio:3/2;max-height:440px}.bart-art img{object-position:center 30%}.bart-art::after{background:linear-gradient(0deg,#091a32a6,transparent 16%)}.bart-gallery{grid-template-columns:1fr;gap:14px}}
