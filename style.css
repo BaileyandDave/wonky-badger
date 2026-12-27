@@ -37,3 +37,23 @@ footer{padding:25px 4%;background:#051226;display:flex;justify-content:space-bet
 .social-button{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid #e6c579;border-radius:999px;color:#f8d78c;background:#0b1b32;font-size:.85rem;font-weight:700;min-height:42px}
 .social-button:hover,.social-button:focus-visible{background:#f8d78c;color:#071428;outline-offset:3px}
 @media(max-width:550px){.social-links{width:100%}.social-button{flex:1 1 auto;padding:10px}}
+
+/* Year-round artist theme; Christmas media remains in the catalogue. */
+.evergreen-hero{position:relative;isolation:isolate;overflow:hidden;min-height:250px;display:flex;align-items:center;background:radial-gradient(ellipse at 82% 52%,#2c2264 0%,transparent 55%),linear-gradient(118deg,#061629,#102544 52%,#141934);border-bottom:1px solid #c5a76b66}
+.evergreen-hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:repeating-linear-gradient(0deg,transparent 0 29px,#7b9cd5 30px,transparent 31px 60px),repeating-linear-gradient(90deg,transparent 0 59px,#7b9cd5 60px,transparent 61px 120px);mask-image:linear-gradient(90deg,transparent,#000)}
+.evergreen-home{min-height:clamp(320px,43vw,510px)}
+.evergreen-inner{width:min(1180px,100%);padding:46px 28px;margin:auto;position:relative;z-index:1}
+.evergreen-inner h1{font-weight:900;font-style:italic;letter-spacing:-.055em;line-height:1.03;font-size:clamp(2.7rem,7vw,5.2rem);color:var(--gold);margin:0 0 14px;text-shadow:0 0 26px #f8d78c38;max-width:72%}
+.evergreen-home h1{font-size:clamp(3rem,9vw,7rem)}.evergreen-inner p{font-size:clamp(1.05rem,2vw,1.4rem);color:#e0e8f5;margin:0 0 24px;max-width:55%}
+.evergreen-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.evergreen-actions .button{min-height:46px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.button.secondary{background:#10233c;color:var(--gold);border:1px solid #d6b675}
+.sound-bars{position:absolute;z-index:0;right:7%;width:32%;height:66%;display:flex;gap:clamp(3px,.55vw,9px);align-items:center;justify-content:center;transform:skewY(-7deg);opacity:.65}
+.sound-bars i{display:block;width:6%;height:var(--level);border-radius:30px;background:linear-gradient(#71dae9,#376ca3 55%,#ad77de);box-shadow:0 0 16px #66d5ff44}
+.home-explore{padding-bottom:32px}.home-explore>h2{margin-bottom:22px}.evergreen-tiles{padding:0;background:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.evergreen-tiles .tile{position:relative;text-align:left;padding:22px;min-height:148px;border-color:#a38b586e;background:linear-gradient(135deg,#112440,#09172b);transition:border-color .2s,background .2s}
+.evergreen-tiles .tile:hover{border-color:var(--gold);background:#182d48}.evergreen-tiles .tile h2{color:#fff7e8;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:1.2rem;letter-spacing:0;margin:8px 0 2px}
+.evergreen-tiles .tile p{font-size:.88rem;min-height:0;letter-spacing:0;margin:0;color:#d2dcea}.tile-symbol{font-size:1.7rem;color:var(--gold);line-height:1}.tile-arrow{position:absolute;right:18px;top:17px;color:var(--gold)}
+.release-summary{background:#0b1b32;border:1px solid #a38b586e;border-radius:12px;margin:0 auto 40px;max-width:1124px;padding:28px}.release-summary h2{margin-top:8px}.release-summary p a,.archive-reel p a{color:var(--gold);text-decoration:underline}
+.archive-reel{max-width:420px;margin:0 auto;text-align:center}.archive-reel video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border-radius:14px;object-fit:contain;background:#090914}
+@media(max-width:1200px){.release-summary{margin:0 28px 40px}}
+@media(max-width:550px){.evergreen-hero{min-height:210px}.evergreen-home{min-height:330px}.evergreen-inner{padding:30px 18px}.evergreen-inner h1{max-width:100%}.evergreen-inner p{max-width:90%;margin-bottom:20px}.sound-bars{right:0;bottom:0;width:55%;height:85%;opacity:.17}.evergreen-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.evergreen-tiles .tile{padding:15px;min-height:128px}.evergreen-tiles .tile h2{font-size:1.05rem}.evergreen-tiles .tile p{font-size:.78rem}.release-summary{margin:0 18px 30px;padding:20px}.evergreen-actions .button{padding:11px 16px}.home-explore{padding-bottom:24px}}
